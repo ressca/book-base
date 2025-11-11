@@ -1,3 +1,3 @@
-# Strona z wyszukiwaniem ksiązek, zrobiona na praktyki
+# Strona z wyszukiwaniem książek, zrobiona na praktyki
 
 ## Korzysta z API Open Library
